@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusHub | Weather & Cinema Dashboard</title>
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="dashboard-container">
+     
+        <header class="navbar">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <h1>Nexus<span>Hub</span></h1>
+            </div>
+            <nav class="nav-links">
+                <button class="nav-btn active" data-tab="dashboard" id="btnDashboard">
+                    <span class="btn-icon">◳</span> Dashboard
+                </button>
+                <button class="nav-btn" data-tab="weather" id="btnWeather">
+                    <span class="btn-icon">☼</span> Weather Hub
+                </button>
+                <button class="nav-btn" data-tab="movies" id="btnMovies">
+                    <span class="btn-icon">🍿</span> Cinema Guide
+                </button>
+            </nav>
+            <div class="live-date" id="liveDate">Loading...</div>
+        </header>
+
+       
+        <main class="workspace">
+          
+            <section id="dashboardSection" class="tab-content active">
+                <div class="welcome-banner">
+                    <h2>Welcome to Nexus<span>Hub</span></h2>
+                    <p>Your minimalist, high-performance central control panel for real-time weather reports and cinematic discoveries.</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                   
+                    <div class="preview-card" id="cardWeatherLink">
+                        <div class="card-badge">Realtime API</div>
+                        <div class="card-icon-wrapper weather-color">☼</div>
+                        <h3>Weather Hub</h3>
+                        <p>Get current conditions, wind details, humidity levels and visual indicators for cities worldwide.</p>
+                        <span class="card-action">Open Weather Hub →</span>
+                    </div>
+
+                  
+                    <div class="preview-card" id="cardMoviesLink">
+                        <div class="card-badge">OMDb Database</div>
+                        <div class="card-icon-wrapper movie-color">🍿</div>
+                        <h3>Cinema Guide</h3>
+                        <p>Explore movie titles, browse cinematic posters, review IMDB ratings, plot summaries, and genres.</p>
+                        <span class="card-action">Open Cinema Guide →</span>
+                    </div>
+                </div>
+            </section>
+
+           
+            <section id="weatherSection" class="tab-content">
+                <div class="section-header">
+                    <h2>Weather Hub</h2>
+                    <p>Track current meteorological conditions in any city across the globe.</p>
+                </div>
+                <div class="search-container">
+                    <div class="search-input-wrapper">
+                        <span class="input-icon">☼</span>
+                        <input type="text" id="cityInput" placeholder="Enter city name... e.g., London, Tokyo">
+                    </div>
+                    <button id="weatherBtn" class="primary-btn">Get Weather</button>
+                </div>
+                <div id="weatherResult" class="result-card-container">
+                    <div class="placeholder-state">
+                        <span class="placeholder-icon">☼</span>
+                        <p>Search for a city above to inspect local weather data.</p>
+                    </div>
+                </div>
+            </section>
+
+          
+            <section id="moviesSection" class="tab-content">
+                <div class="section-header">
+                    <h2>Cinema Guide</h2>
+                    <p>Lookup details for your favorite movies, TV shows, and blockbusters.</p>
+                </div>
+                <div class="search-container">
+                    <div class="search-input-wrapper">
+                        <span class="input-icon">🍿</span>
+                        <input type="text" id="movieInput" placeholder="Enter movie title... e.g., Inception, Interstellar">
+                    </div>
+                    <button id="movieBtn" class="primary-btn">Search Movie</button>
+                </div>
+                <div id="movieResult" class="result-card-container">
+                    <div class="placeholder-state">
+                        <span class="placeholder-icon">🍿</span>
+                        <p>Search for a movie title to access cinema information.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Designed with premium aesthetics. API integrations powered by OpenWeather and OMDb.</p>
+        </footer>
+    </div>
+    
+    <script src="app.js" type="module"></script>
+</body>
+</html>
